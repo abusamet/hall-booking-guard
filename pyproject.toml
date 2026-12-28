@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hall-booking-guard"
+version = "0.1.0"
+description = "Offline audit for Bangladesh convention and community hall bookings: double bookings, expired holds, balances, deposits, refunds"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh", "convention-hall", "booking", "audit", "wedding"]
+
+[project.scripts]
+hall-booking-guard = "hall_booking_guard.cli:main"
+
+[tool.setuptools]
+packages = ["hall_booking_guard"]
