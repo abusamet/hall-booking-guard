@@ -1,0 +1,7 @@
+booking_id,hall,event_date,shift,status,client,phone,guests_expected,guests_actual,hall_rent,plate_rate,extras,security_deposit,paid,deposit_returned,refund_paid,booked_on,hold_until,cancelled_on,shifted_from
+B-101,Gold Hall,2027-01-15,evening,confirmed,Rahim Uddin,01710000001,400,0,120000,650,15000,20000,200000,0,0,2026-12-20,,,
+B-102,Gold Hall,2027-01-15,evening,confirmed,Karim Sheikh,01710000002,300,0,120000,650,0,20000,100000,0,0,2026-12-22,,,
+B-103,Silver Hall,2027-01-20,morning,provisional,Nasrin Akter,01710000003,200,0,60000,550,0,10000,0,0,0,2026-12-24,2026-12-26,,
+B-104,Silver Hall,2026-12-30,evening,confirmed,Imran Hossain,01710000004,250,0,60000,550,5000,10000,80000,0,0,2026-12-10,,,
+B-105,Gold Hall,2026-12-18,evening,completed,Farhana Rahman,01710000005,350,372,120000,650,10000,20000,377300,0,0,2026-11-02,,,
+B-106,Silver Hall,2027-02-12,evening,cancelled,Tanvir Ahmed,01710000006,180,0,60000,550,0,10000,80000,0,0,2026-12-01,,2026-12-27,
