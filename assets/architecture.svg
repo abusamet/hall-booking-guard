@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#0b1f3a"/>
+<g font-family="Arial,sans-serif" font-size="23" fill="#f5eeda" text-anchor="middle">
+<rect x="40" y="105" width="220" height="90" rx="14" fill="#14335c" stroke="#c9a227"/>
+<text x="150" y="145">Booking diary</text><text x="150" y="178" fill="#9fd8c9">CSV export</text>
+<rect x="350" y="105" width="240" height="90" rx="14" fill="#14335c" stroke="#c9a227"/>
+<text x="470" y="145">Audit engine</text><text x="470" y="178" fill="#9fd8c9">shifts · holds · money</text>
+<rect x="680" y="105" width="220" height="90" rx="14" fill="#14335c" stroke="#c9a227"/>
+<text x="790" y="145">Findings</text><text x="790" y="178" fill="#9fd8c9">critical / warning</text>
+<rect x="970" y="105" width="200" height="90" rx="14" fill="#14335c" stroke="#c9a227"/>
+<text x="1070" y="145">EN / BN drafts</text><text x="1070" y="178" fill="#9fd8c9">you send them</text>
+</g>
+<g stroke="#c9a227" stroke-width="4" fill="#c9a227">
+<line x1="262" y1="150" x2="344" y2="150"/><polygon points="344,142 360,150 344,158"/>
+<line x1="592" y1="150" x2="674" y2="150"/><polygon points="674,142 690,150 674,158"/>
+<line x1="902" y1="150" x2="964" y2="150"/><polygon points="964,142 980,150 964,158"/>
+</g>
+<text x="600" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#c7d2e0">100% offline · zero dependencies · phones masked</text>
+</svg>
